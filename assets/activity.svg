@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="228" viewBox="0 0 1000 228" role="img" aria-label="nRnWorld contribution activity rhythm">
+<title>nRnWorld contribution activity rhythm</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a0a0c"/>
+    <stop offset="100%" stop-color="#040405"/>
+  </linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#89CFF0" stroke-opacity="0.065" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow" cx="18%" cy="0%" r="65%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.11"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowR" cx="82%" cy="12%" r="60%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.09"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="lineFade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0"/>
+    <stop offset="18%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="82%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#89CFF0" stop-opacity="0.34"/><stop offset="100%" stop-color="#89CFF0" stop-opacity="0.01"/></linearGradient>
+  <style>
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-weight: 400; }
+    .it { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .rise { animation: rise .8s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes rise { from { transform: translateY(8px); } }
+    .fade { animation: fade .8s ease-out backwards; }
+    @keyframes fade { from { opacity: 0.85; } }
+    .breathe { animation: breathe 3.8s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+    @keyframes twinkle { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .flow { animation: flow 2.4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .flow-r { animation: flowr 3.6s linear infinite; }
+    @keyframes flowr { to { stroke-dashoffset: 24; } }
+    .draw { animation: draw 1.4s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes draw { from { opacity: 0.55; } }
+    .kose { animation: kose .7s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes kose { from { transform: translate(var(--dx, 0px), var(--dy, 0px)); } }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 0.3; } 50% { opacity: 0.95; } }
+    .ripple { transform-box: fill-box; transform-origin: center; animation: ripple 2.8s ease-out infinite; }
+    @keyframes ripple { from { transform: scale(.4); opacity: .9; } to { transform: scale(3); opacity: 0; } }
+    .marquee { animation: marquee 48s linear infinite; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-960px); } }
+    
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+</defs>
+
+<rect width="1000" height="228" rx="16" fill="url(#bg)"/>
+<rect width="1000" height="228" rx="16" fill="url(#grid)"/>
+<rect width="1000" height="228" rx="16" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="999" height="227" rx="15.5" fill="none" stroke="#1c2b3a"/>
+<circle cx="34" cy="30" r="2.6" fill="#89CFF0" class="breathe"/>
+<text x="46" y="34" class="mono" font-size="10.5" fill="#89CFF0" letter-spacing="1.4">CONTRIBUTION RHYTHM · 3,896 TOTAL CONTRIBUTIONS</text>
+<text x="968" y="34" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">CURRENT STREAK 11d · BEST 21d</text>
+<line x1="28" y1="48" x2="972" y2="48" stroke="#1c2b3a" stroke-dasharray="944" class="draw" style="--len:944"/>
+<line x1="32" y1="108" x2="968" y2="108" stroke="#1c2b3a" stroke-dasharray="3 5" stroke-opacity="0.6"/>
+<line x1="32" y1="148" x2="968" y2="148" stroke="#1c2b3a" stroke-dasharray="3 5" stroke-opacity="0.6"/>
+<path d="M32.0,174.0 L51.1,167.0 L70.2,179.0 L89.3,160.0 L108.4,171.0 L127.5,144.0 L146.6,176.0 L165.7,172.0 L184.8,135.0 L203.9,163.0 L223.0,170.0 L242.1,156.0 L261.2,174.0 L280.3,117.0 L299.4,166.0 L318.5,172.0 L337.6,149.0 L356.7,160.0 L375.8,176.0 L394.9,128.0 L414.0,167.0 L433.1,163.0 L452.2,172.0 L471.3,103.0 L490.4,156.0 L509.6,170.0 L528.7,165.0 L547.8,137.0 L566.9,167.0 L586.0,174.0 L605.1,82.0 L624.2,147.0 L643.3,160.0 L662.4,167.0 L681.5,133.0 L700.6,158.0 L719.7,172.0 L738.8,144.0 L757.9,165.0 L777.0,121.0 L796.1,163.0 L815.2,170.0 L834.3,153.0 L853.4,110.0 L872.5,156.0 L891.6,167.0 L910.7,140.0 L929.8,160.0 L948.9,172.0 L968.0,147.0 L968,188 L32,188 Z" fill="url(#waveFill)" class="fade" style="animation-delay:0.35s"/>
+<path id="waveLine" d="M32.0,174.0 L51.1,167.0 L70.2,179.0 L89.3,160.0 L108.4,171.0 L127.5,144.0 L146.6,176.0 L165.7,172.0 L184.8,135.0 L203.9,163.0 L223.0,170.0 L242.1,156.0 L261.2,174.0 L280.3,117.0 L299.4,166.0 L318.5,172.0 L337.6,149.0 L356.7,160.0 L375.8,176.0 L394.9,128.0 L414.0,167.0 L433.1,163.0 L452.2,172.0 L471.3,103.0 L490.4,156.0 L509.6,170.0 L528.7,165.0 L547.8,137.0 L566.9,167.0 L586.0,174.0 L605.1,82.0 L624.2,147.0 L643.3,160.0 L662.4,167.0 L681.5,133.0 L700.6,158.0 L719.7,172.0 L738.8,144.0 L757.9,165.0 L777.0,121.0 L796.1,163.0 L815.2,170.0 L834.3,153.0 L853.4,110.0 L872.5,156.0 L891.6,167.0 L910.7,140.0 L929.8,160.0 L948.9,172.0 L968.0,147.0" fill="none" stroke="#89CFF0" stroke-width="2" stroke-linejoin="round" stroke-dasharray="1800" class="draw" style="--len:1800;animation-delay:0.15s"/>
+<!-- Traveling light pulse along the activity wave -->
+<g opacity="0">
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="5.6s" begin="1.2s" repeatCount="indefinite"/>
+  <animateMotion dur="5.6s" begin="1.2s" repeatCount="indefinite">
+    <mpath href="#waveLine" xlink:href="#waveLine"/>
+  </animateMotion>
+  <circle r="7" fill="#89CFF0" opacity="0.24"/>
+  <circle r="2.8" fill="#BAE6FD"/>
+</g>
+<line x1="605.1" y1="82.0" x2="605.1" y2="188" stroke="#BAE6FD" stroke-opacity="0.55" stroke-dasharray="3 3"/>
+<circle cx="605.1" cy="82.0" r="8" fill="none" stroke="#BAE6FD" stroke-width="1.2" class="ripple"/>
+<circle cx="605.1" cy="82.0" r="4.5" fill="#BAE6FD"/>
+<line x1="32" y1="188" x2="968" y2="188" stroke="#2c4660"/>
+<text x="32" y="208" class="mono" font-size="9.5" fill="#64748B">SHIPPING EXTENSIONS, APPS &amp; TOOLS CONTINUOUSLY</text>
+<text x="968" y="208" text-anchor="end" class="mono" font-size="9.5" fill="#89CFF0">GITHUB.COM/NRN-WORLD</text>
+</svg>

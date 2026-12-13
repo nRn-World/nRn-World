@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="396" viewBox="0 0 1000 396" role="img" aria-label="About nRnWorld — Stockholm, Sweden">
+<title>About nRnWorld — Stockholm, Sweden</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a0a0c"/>
+    <stop offset="100%" stop-color="#040405"/>
+  </linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#89CFF0" stroke-opacity="0.065" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow" cx="18%" cy="0%" r="65%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.11"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowR" cx="82%" cy="12%" r="60%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.09"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="lineFade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0"/>
+    <stop offset="18%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="82%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </linearGradient>
+  
+  <style>
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-weight: 400; }
+    .it { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .rise { animation: rise .8s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes rise { from { transform: translateY(8px); } }
+    .fade { animation: fade .8s ease-out backwards; }
+    @keyframes fade { from { opacity: 0.85; } }
+    .breathe { animation: breathe 3.8s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+    @keyframes twinkle { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .flow { animation: flow 2.4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .flow-r { animation: flowr 3.6s linear infinite; }
+    @keyframes flowr { to { stroke-dashoffset: 24; } }
+    .draw { animation: draw 1.4s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes draw { from { opacity: 0.55; } }
+    .kose { animation: kose .7s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes kose { from { transform: translate(var(--dx, 0px), var(--dy, 0px)); } }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 0.3; } 50% { opacity: 0.95; } }
+    .ripple { transform-box: fill-box; transform-origin: center; animation: ripple 2.8s ease-out infinite; }
+    @keyframes ripple { from { transform: scale(.4); opacity: .9; } to { transform: scale(3); opacity: 0; } }
+    .marquee { animation: marquee 48s linear infinite; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-960px); } }
+    
+    .orbRot { transform-origin: 184px 166px; animation: orbRot 22s linear infinite; }
+    @keyframes orbRot { to { transform: rotate(360deg); } }
+    .scanLine { animation: scanLine 5.5s ease-in-out infinite; }
+    @keyframes scanLine { 0%,100% { transform: translateY(0px); opacity: 0.12; } 50% { transform: translateY(250px); opacity: 0.5; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+</defs>
+
+<rect width="1000" height="396" rx="16" fill="url(#bg)"/>
+<rect width="1000" height="396" rx="16" fill="url(#grid)"/>
+<rect width="1000" height="396" rx="16" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="999" height="395" rx="15.5" fill="none" stroke="#1c2b3a"/>
+<!-- Left Identity Visual Panel -->
+<rect x="24" y="24" width="320" height="348" rx="12" fill="#080c12" stroke="#1c2b3a"/>
+<rect x="36" y="74" width="296" height="1.5" fill="#89CFF0" opacity="0.22" class="scanLine"/>
+<text x="44" y="54" class="mono" font-size="10" fill="#89CFF0" letter-spacing="1.6">NRNWORLD · PROFILE</text>
+<line x1="44" y1="68" x2="324" y2="68" stroke="#1c2b3a" stroke-dasharray="280" class="draw" style="--len:280"/>
+<!-- Animated Geometric Orbit Emblem -->
+<circle cx="184" cy="166" r="64" fill="none" stroke="#89CFF0" stroke-opacity="0.2" stroke-dasharray="4 4" class="flow"/>
+<circle cx="184" cy="166" r="44" fill="none" stroke="#89CFF0" stroke-opacity="0.38" stroke-dasharray="2 6" class="flow-r"/>
+<circle cx="184" cy="166" r="24" fill="rgba(137,207,240,0.12)" stroke="#89CFF0" stroke-width="1.4"/>
+<circle cx="184" cy="166" r="24" fill="none" stroke="#BAE6FD" stroke-width="1" class="ripple"/>
+<text x="184" y="172" text-anchor="middle" class="serif" font-size="16" fill="#BAE6FD">nRn</text>
+<g class="orbRot">
+  <circle cx="248" cy="166" r="4" fill="#89CFF0" class="breathe"/>
+  <circle cx="140" cy="122" r="3.2" fill="#BAE6FD" class="twinkle"/>
+  <circle cx="146" cy="214" r="3.2" fill="#5BB8E8"/>
+</g>
+<g class="rise" style="animation-delay:0.2s">
+  <text x="184" y="264" text-anchor="middle" class="serif" font-size="22" fill="#F2F8FC">nRnWorld</text>
+  <text x="184" y="286" text-anchor="middle" class="it" font-size="14" fill="#89CFF0">I dream. I build. I share.</text>
+</g>
+<line x1="64" y1="306" x2="304" y2="306" stroke="#1c2b3a"/>
+<text x="184" y="330" text-anchor="middle" class="mono" font-size="10.5" fill="#94A3B8">STOCKHOLM, SWEDEN</text>
+<text x="184" y="348" text-anchor="middle" class="mono" font-size="10" fill="#64748B">59°19'N · 18°04'E</text>
+
+<!-- Right Terminal Window -->
+<rect x="364" y="24" width="612" height="348" rx="12" fill="#05070c" stroke="#1c2b3a"/>
+<rect x="364" y="24" width="612" height="34" rx="12" fill="#0a101b"/>
+<rect x="364" y="46" width="612" height="12" fill="#0a101b"/>
+<line x1="364" y1="58" x2="976" y2="58" stroke="#1c2b3a"/>
+<circle cx="386" cy="41" r="4.5" fill="#1c2b3a"/>
+<circle cx="402" cy="41" r="4.5" fill="#2c4660"/>
+<circle cx="418" cy="41" r="4.5" fill="#89CFF0" class="breathe"/>
+<text x="670" y="45" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">nrnworld@stockholm  —  zsh</text>
+
+<g class="rise" style="animation-delay:0.15s">
+  <text x="388" y="90" class="mono" font-size="12" fill="#89CFF0">$ whoami</text>
+  <text x="388" y="110" class="mono" font-size="12" fill="#F2F8FC">nRnWorld — indie builder creating free software from Stockholm, Sweden</text>
+</g>
+<g class="rise" style="animation-delay:0.28s">
+  <text x="388" y="142" class="mono" font-size="12" fill="#89CFF0">$ cat motto.txt</text>
+  <text x="388" y="162" class="mono" font-size="12" fill="#BAE6FD">I dream. I build. I share.</text>
+</g>
+<g class="rise" style="animation-delay:0.4s">
+  <text x="388" y="194" class="mono" font-size="12" fill="#89CFF0">$ ls -1 ~/products</text>
+  <text x="388" y="214" class="mono" font-size="12" fill="#F2F8FC">browser-extensions/   (5 live on Chrome Web Store &amp; Firefox AMO)</text>
+  <text x="388" y="233" class="mono" font-size="12" fill="#F2F8FC">google-play-apps/     (ParkiSthlm · DoneTogether)</text>
+  <text x="388" y="252" class="mono" font-size="12" fill="#F2F8FC">nrnworld.one/         (Project Hub + SecretPrompts · 56+ AI prompts)</text>
+</g>
+<g class="rise" style="animation-delay:0.52s">
+  <text x="388" y="284" class="mono" font-size="12" fill="#89CFF0">$ cat stack.txt</text>
+  <text x="388" y="304" class="mono" font-size="12" fill="#94A3B8">TypeScript · JavaScript · React · Vite · C# · Kotlin · Python · Workers</text>
+</g>
+<text x="388" y="338" class="mono" font-size="12" fill="#89CFF0">$ _</text>
+<rect x="404" y="326" width="8" height="15" fill="#89CFF0" class="blink"/>
+</svg>

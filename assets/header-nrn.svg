@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="nRnWorld — I dream. I build. I share. Stockholm, Sweden.">
+<title>nRnWorld — I dream. I build. I share. Stockholm, Sweden.</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a0a0c"/>
+    <stop offset="100%" stop-color="#040405"/>
+  </linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#89CFF0" stroke-opacity="0.065" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow" cx="18%" cy="0%" r="65%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.11"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowR" cx="82%" cy="12%" r="60%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.09"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="lineFade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0"/>
+    <stop offset="18%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="82%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </linearGradient>
+  
+    <linearGradient id="nrnMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="35%" stop-color="#89CFF0"/>
+      <stop offset="70%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+    <radialGradient id="emblemGlow" cx="746" cy="186" r="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#89CFF0" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  <style>
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-weight: 400; }
+    .it { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .rise { animation: rise .8s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes rise { from { transform: translateY(8px); } }
+    .fade { animation: fade .8s ease-out backwards; }
+    @keyframes fade { from { opacity: 0.85; } }
+    .breathe { animation: breathe 3.8s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+    @keyframes twinkle { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .flow { animation: flow 2.4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .flow-r { animation: flowr 3.6s linear infinite; }
+    @keyframes flowr { to { stroke-dashoffset: 24; } }
+    .draw { animation: draw 1.4s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes draw { from { opacity: 0.55; } }
+    .kose { animation: kose .7s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes kose { from { transform: translate(var(--dx, 0px), var(--dy, 0px)); } }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 0.3; } 50% { opacity: 0.95; } }
+    .ripple { transform-box: fill-box; transform-origin: center; animation: ripple 2.8s ease-out infinite; }
+    @keyframes ripple { from { transform: scale(.4); opacity: .9; } to { transform: scale(3); opacity: 0; } }
+    .marquee { animation: marquee 48s linear infinite; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-960px); } }
+    
+    .spinCCW { transform-origin: 746px 186px; animation: spinCCW 48s linear infinite; }
+    @keyframes spinCCW { to { transform: rotate(-360deg); } }
+    .spinCW { transform-origin: 746px 186px; animation: spinCW 64s linear infinite; }
+    @keyframes spinCW { to { transform: rotate(360deg); } }
+    .nabiz { transform-origin: 746px 186px; animation: nabiz 4.4s ease-in-out infinite; }
+    @keyframes nabiz { 0%,100% { opacity: .75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.045); } }
+    .guc { transform-origin: 746px 186px; animation: guc 1.2s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes guc { from { opacity: 0; transform: scale(.92) rotate(-6deg); } }
+    .sok { transform-origin: 746px 186px; animation: sok 5.2s ease-out infinite; }
+    @keyframes sok { 0% { opacity: .55; transform: scale(.7); } 100% { opacity: 0; transform: scale(1.42); } }
+    .spot0 { animation: spot0 14s ease-in-out infinite; }
+    @keyframes spot0 { 0%,0% { opacity: 0; } 3%,12% { opacity: 1; } 15%,100% { opacity: 0; } }
+.spot1 { animation: spot1 14s ease-in-out infinite; }
+    @keyframes spot1 { 0%,14.3% { opacity: 0; } 17.3%,26.3% { opacity: 1; } 29.3%,100% { opacity: 0; } }
+.spot2 { animation: spot2 14s ease-in-out infinite; }
+    @keyframes spot2 { 0%,28.6% { opacity: 0; } 31.6%,40.6% { opacity: 1; } 43.6%,100% { opacity: 0; } }
+.spot3 { animation: spot3 14s ease-in-out infinite; }
+    @keyframes spot3 { 0%,42.9% { opacity: 0; } 45.9%,54.9% { opacity: 1; } 57.9%,100% { opacity: 0; } }
+.spot4 { animation: spot4 14s ease-in-out infinite; }
+    @keyframes spot4 { 0%,57.1% { opacity: 0; } 60.1%,69.1% { opacity: 1; } 72.1%,100% { opacity: 0; } }
+.spot5 { animation: spot5 14s ease-in-out infinite; }
+    @keyframes spot5 { 0%,71.4% { opacity: 0; } 74.4%,83.4% { opacity: 1; } 86.4%,100% { opacity: 0; } }
+.spot6 { animation: spot6 14s ease-in-out infinite; }
+    @keyframes spot6 { 0%,85.7% { opacity: 0; } 88.7%,97.7% { opacity: 1; } 100.7%,100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+</defs>
+
+<rect width="1000" height="440" rx="16" fill="url(#bg)"/>
+<rect width="1000" height="440" rx="16" fill="url(#grid)"/>
+<rect width="1000" height="440" rx="16" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="999" height="439" rx="15.5" fill="none" stroke="#1c2b3a"/>
+<circle cx="746" cy="186" r="185" fill="url(#emblemGlow)" class="nabiz"/>
+
+<!-- Left Editorial Hero Column -->
+<g class="rise" style="animation-delay:0.05s">
+  <rect x="34" y="34" width="272" height="24" rx="12" fill="rgba(137,207,240,0.08)" stroke="#2c4660"/>
+  <circle cx="48" cy="46" r="3" fill="#89CFF0" class="breathe"/>
+  <text x="58" y="49.5" class="mono" font-size="9.5" fill="#BAE6FD" letter-spacing="1.2">nRn  ·  STOCKHOLM, SE  ·  FREE TOOLS</text>
+</g>
+
+<g class="rise" style="animation-delay:0.15s">
+  <text x="34" y="122" class="serif" font-size="60" fill="#F2F8FC" letter-spacing="-0.5">nRnWorld</text>
+</g>
+<g class="rise" style="animation-delay:0.25s">
+  <text x="34" y="158" class="it" font-size="22" fill="#89CFF0">I dream. I build. I share.</text>
+</g>
+
+<g class="rise" style="animation-delay:0.35s">
+  <text x="34" y="198" class="sans" font-size="14" fill="#94A3B8">Free browser extensions, Android apps, websites and</text>
+  <text x="34" y="219" class="sans" font-size="14" fill="#94A3B8">AI prompt galleries built independently in Stockholm.</text>
+  <text x="34" y="240" class="sans" font-size="14" fill="#94A3B8">Clean interfaces, local-first privacy, zero fluff.</text>
+</g>
+
+<!-- Status Indicator Pill -->
+<g class="rise" style="animation-delay:0.45s">
+  <rect x="34" y="272" width="332" height="30" rx="8" fill="#060a12" stroke="#1c2b3a"/>
+  <circle cx="50" cy="287" r="3.5" fill="#89CFF0" class="breathe"/>
+  <text x="62" y="291" class="mono" font-size="10.5" fill="#89CFF0" font-weight="700">ACTIVE</text>
+  <line x1="116" y1="279" x2="116" y2="295" stroke="#1c2b3a"/>
+  <text x="128" y="291" class="mono" font-size="10.5" fill="#F2F8FC">nrnworld.one · SecretPrompts (56+)</text>
+</g>
+
+<!-- Right Metallic Baby-Blue nRn Orbital Emblem -->
+<circle cx="746" cy="186" r="112" fill="none" stroke="#89CFF0" stroke-width="1.2" class="sok"/>
+<circle cx="746" cy="186" r="112" fill="none" stroke="#BAE6FD" stroke-width="0.9" class="sok" style="animation-delay:2.6s"/>
+<circle cx="746" cy="186" r="144" fill="none" stroke="#89CFF0" stroke-opacity="0.22"/>
+<circle cx="746" cy="186" r="118" fill="none" stroke="#89CFF0" stroke-opacity="0.2" stroke-dasharray="4 6" class="flow"/>
+<circle cx="746" cy="186" r="94" fill="none" stroke="#BAE6FD" stroke-opacity="0.14" stroke-dasharray="2 8" class="flow-r"/>
+<ellipse cx="746" cy="186" rx="172" ry="62" fill="none" stroke="#89CFF0" stroke-opacity="0.25" transform="rotate(-14 746 186)"/>
+<ellipse cx="746" cy="186" rx="158" ry="44" fill="none" stroke="#BAE6FD" stroke-opacity="0.18" transform="rotate(18 746 186)"/>
+
+<g class="spinCCW"><line x1="746.0" y1="54.0" x2="746.0" y2="42.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="760.3" y1="49.8" x2="761.1" y2="42.8" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="774.5" y1="52.0" x2="775.9" y2="45.1" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="788.3" y1="55.7" x2="790.5" y2="49.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="801.7" y1="60.8" x2="804.6" y2="54.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="812.0" y1="71.7" x2="818.0" y2="61.3" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="826.5" y1="75.2" x2="830.6" y2="69.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="837.7" y1="84.2" x2="842.4" y2="79.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="847.8" y1="94.3" x2="853.0" y2="89.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="856.8" y1="105.5" x2="862.5" y2="101.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="860.3" y1="120.0" x2="870.7" y2="114.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="871.2" y1="130.3" x2="877.6" y2="127.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="876.3" y1="143.7" x2="883.0" y2="141.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="880.0" y1="157.5" x2="886.9" y2="156.1" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="882.2" y1="171.7" x2="889.2" y2="170.9" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="878.0" y1="186.0" x2="890.0" y2="186.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="882.2" y1="200.3" x2="889.2" y2="201.1" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="880.0" y1="214.5" x2="886.9" y2="215.9" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="876.3" y1="228.3" x2="883.0" y2="230.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="871.2" y1="241.7" x2="877.6" y2="244.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="860.3" y1="252.0" x2="870.7" y2="258.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="856.8" y1="266.5" x2="862.5" y2="270.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="847.8" y1="277.7" x2="853.0" y2="282.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="837.7" y1="287.8" x2="842.4" y2="293.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="826.5" y1="296.8" x2="830.6" y2="302.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="812.0" y1="300.3" x2="818.0" y2="310.7" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="801.7" y1="311.2" x2="804.6" y2="317.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="788.3" y1="316.3" x2="790.5" y2="323.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="774.5" y1="320.0" x2="775.9" y2="326.9" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="760.3" y1="322.2" x2="761.1" y2="329.2" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="746.0" y1="318.0" x2="746.0" y2="330.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="731.7" y1="322.2" x2="730.9" y2="329.2" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="717.5" y1="320.0" x2="716.1" y2="326.9" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="703.7" y1="316.3" x2="701.5" y2="323.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="690.3" y1="311.2" x2="687.4" y2="317.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="680.0" y1="300.3" x2="674.0" y2="310.7" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="665.5" y1="296.8" x2="661.4" y2="302.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="654.3" y1="287.8" x2="649.6" y2="293.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="644.2" y1="277.7" x2="639.0" y2="282.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="635.2" y1="266.5" x2="629.5" y2="270.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="631.7" y1="252.0" x2="621.3" y2="258.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="620.8" y1="241.7" x2="614.4" y2="244.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="615.7" y1="228.3" x2="609.0" y2="230.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="612.0" y1="214.5" x2="605.1" y2="215.9" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="609.8" y1="200.3" x2="602.8" y2="201.1" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="614.0" y1="186.0" x2="602.0" y2="186.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="609.8" y1="171.7" x2="602.8" y2="170.9" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="612.0" y1="157.5" x2="605.1" y2="156.1" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="615.7" y1="143.7" x2="609.0" y2="141.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="620.8" y1="130.3" x2="614.4" y2="127.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="631.7" y1="120.0" x2="621.3" y2="114.0" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="635.2" y1="105.5" x2="629.5" y2="101.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="644.2" y1="94.3" x2="639.0" y2="89.6" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="654.3" y1="84.2" x2="649.6" y2="79.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="665.5" y1="75.2" x2="661.4" y2="69.5" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="680.0" y1="71.7" x2="674.0" y2="61.3" stroke="#89CFF0" stroke-opacity="0.58" stroke-width="1.2"/><line x1="690.3" y1="60.8" x2="687.4" y2="54.4" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="703.7" y1="55.7" x2="701.5" y2="49.0" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="717.5" y1="52.0" x2="716.1" y2="45.1" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/><line x1="731.7" y1="49.8" x2="730.9" y2="42.8" stroke="#89CFF0" stroke-opacity="0.24" stroke-width="0.8"/>
+  <polygon points="746,32 741,43 751,43" fill="#BAE6FD"/>
+</g>
+<g class="spinCW"><circle cx="662" cy="92" r="1.8" fill="#89CFF0" class="twinkle" style="animation-delay:0.00s"/><circle cx="696" cy="78" r="1.3" fill="#BAE6FD" class="twinkle" style="animation-delay:0.21s"/><circle cx="794" cy="84" r="1.7" fill="#89CFF0" class="twinkle" style="animation-delay:0.42s"/><circle cx="838" cy="114" r="1.5" fill="#BAE6FD" class="twinkle" style="animation-delay:0.63s"/><circle cx="634" cy="152" r="1.5" fill="#89CFF0" class="twinkle" style="animation-delay:0.84s"/><circle cx="856" cy="168" r="1.8" fill="#BAE6FD" class="twinkle" style="animation-delay:1.05s"/><circle cx="654" cy="244" r="1.6" fill="#89CFF0" class="twinkle" style="animation-delay:1.26s"/><circle cx="834" cy="256" r="1.5" fill="#BAE6FD" class="twinkle" style="animation-delay:1.47s"/><circle cx="716" cy="286" r="1.3" fill="#89CFF0" class="twinkle" style="animation-delay:1.68s"/><circle cx="778" cy="294" r="1.9" fill="#BAE6FD" class="twinkle" style="animation-delay:1.89s"/><circle cx="682" cy="126" r="1.2" fill="#89CFF0" class="twinkle" style="animation-delay:2.10s"/><circle cx="812" cy="140" r="1.3" fill="#BAE6FD" class="twinkle" style="animation-delay:2.31s"/><circle cx="704" cy="248" r="1.2" fill="#89CFF0" class="twinkle" style="animation-delay:2.52s"/><circle cx="802" cy="234" r="1.4" fill="#BAE6FD" class="twinkle" style="animation-delay:2.73s"/><circle cx="748" cy="66" r="1.6" fill="#89CFF0" class="twinkle" style="animation-delay:2.94s"/><circle cx="648" cy="206" r="1.3" fill="#BAE6FD" class="twinkle" style="animation-delay:3.15s"/><circle cx="734" cy="108" r="1.1" fill="#89CFF0" class="twinkle" style="animation-delay:3.36s"/><circle cx="770" cy="266" r="1.2" fill="#BAE6FD" class="twinkle" style="animation-delay:3.57s"/><circle cx="824" cy="206" r="1.5" fill="#89CFF0" class="twinkle" style="animation-delay:3.78s"/><circle cx="670" cy="178" r="1.3" fill="#BAE6FD" class="twinkle" style="animation-delay:3.99s"/></g>
+
+<!-- Metallic Baby-Blue "nRn" Monogram -->
+<g class="guc">
+  <g filter="url(#softGlow)">
+    <text x="746" y="216" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="94" font-weight="900" letter-spacing="-4" fill="url(#nrnMetal)" stroke="#E0F2FE" stroke-opacity="0.48" stroke-width="1">nRn</text>
+  </g>
+  <g stroke="#040405" stroke-opacity="0.45" stroke-width="1.2" fill="none">
+    <path d="M674 166 L690 152 L712 162 M744 148 L762 172 L746 196 M796 164 L816 154 L824 186"/>
+  </g>
+  <g fill="#E0F2FE">
+    <circle cx="690" cy="152" r="2.2" class="twinkle"/>
+    <circle cx="762" cy="172" r="2.2" class="twinkle" style="animation-delay:0.8s"/>
+    <circle cx="816" cy="154" r="2.2" class="twinkle" style="animation-delay:1.6s"/>
+  </g>
+</g>
+
+
+  <g class="rise" style="animation-delay:0.45s">
+    <rect x="562" y="62" width="132" height="24" rx="12" fill="#060a12" fill-opacity="0.92" stroke="#2c4660"/>
+    <rect x="562" y="62" width="132" height="24" rx="12" fill="rgba(137,207,240,0.12)" stroke="#BAE6FD" stroke-width="1.2" class="spot0"/>
+    <circle cx="575" cy="74" r="3" fill="#89CFF0" class="breathe" style="animation-delay:0.0s"/>
+    <text x="586" y="77.5" class="mono" font-size="10" fill="#F2F8FC">SecretPrompts</text>
+  </g>
+  <g class="rise" style="animation-delay:0.53s">
+    <rect x="768" y="62" width="120" height="24" rx="12" fill="#060a12" fill-opacity="0.92" stroke="#2c4660"/>
+    <rect x="768" y="62" width="120" height="24" rx="12" fill="rgba(137,207,240,0.12)" stroke="#BAE6FD" stroke-width="1.2" class="spot1"/>
+    <circle cx="781" cy="74" r="3" fill="#89CFF0" class="breathe" style="animation-delay:0.4s"/>
+    <text x="792" y="77.5" class="mono" font-size="10" fill="#F2F8FC">NewNewz</text>
+  </g>
+  <g class="rise" style="animation-delay:0.61s">
+    <rect x="846" y="152" width="126" height="24" rx="12" fill="#060a12" fill-opacity="0.92" stroke="#2c4660"/>
+    <rect x="846" y="152" width="126" height="24" rx="12" fill="rgba(137,207,240,0.12)" stroke="#BAE6FD" stroke-width="1.2" class="spot2"/>
+    <circle cx="859" cy="164" r="3" fill="#89CFF0" class="breathe" style="animation-delay:0.8s"/>
+    <text x="870" y="167.5" class="mono" font-size="10" fill="#F2F8FC">ParkiSthlm</text>
+  </g>
+  <g class="rise" style="animation-delay:0.69s">
+    <rect x="774" y="264" width="132" height="24" rx="12" fill="#060a12" fill-opacity="0.92" stroke="#2c4660"/>
+    <rect x="774" y="264" width="132" height="24" rx="12" fill="rgba(137,207,240,0.12)" stroke="#BAE6FD" stroke-width="1.2" class="spot3"/>
+    <circle cx="787" cy="276" r="3" fill="#89CFF0" class="breathe" style="animation-delay:1.2s"/>
+    <text x="798" y="279.5" class="mono" font-size="10" fill="#F2F8FC">DoneTogether</text>
+  </g>
+  <g class="rise" style="animation-delay:0.77s">
+    <rect x="706" y="304" width="134" height="24" rx="12" fill="#060a12" fill-opacity="0.92" stroke="#2c4660"/>
+    <rect x="706" y="304" width="134" height="24" rx="12" fill="rgba(137,207,240,0.12)" stroke="#BAE6FD" stroke-width="1.2" class="spot4"/>
+    <circle cx="719" cy="316" r="3" fill="#89CFF0" class="breathe" style="animation-delay:1.6s"/>
+    <text x="730" y="319.5" class="mono" font-size="10" fill="#F2F8FC">FlashVideoDL</text>
+  </g>
+  <g class="rise" style="animation-delay:0.85s">
+    <rect x="556" y="274" width="146" height="24" rx="12" fill="#060a12" fill-opacity="0.92" stroke="#2c4660"/>
+    <rect x="556" y="274" width="146" height="24" rx="12" fill="rgba(137,207,240,0.12)" stroke="#BAE6FD" stroke-width="1.2" class="spot5"/>
+    <circle cx="569" cy="286" r="3" fill="#89CFF0" class="breathe" style="animation-delay:2.0s"/>
+    <text x="580" y="289.5" class="mono" font-size="10" fill="#F2F8FC">PrivateLinkSaver</text>
+  </g>
+  <g class="rise" style="animation-delay:0.93s">
+    <rect x="534" y="196" width="118" height="24" rx="12" fill="#060a12" fill-opacity="0.92" stroke="#2c4660"/>
+    <rect x="534" y="196" width="118" height="24" rx="12" fill="rgba(137,207,240,0.12)" stroke="#BAE6FD" stroke-width="1.2" class="spot6"/>
+    <circle cx="547" cy="208" r="3" fill="#89CFF0" class="breathe" style="animation-delay:2.4s"/>
+    <text x="558" y="211.5" class="mono" font-size="10" fill="#F2F8FC">NotePin</text>
+  </g>
+
+<!-- Bottom Integrated 5-Metric Strip -->
+<line x1="24" y1="354" x2="976" y2="354" stroke="#1c2b3a" stroke-dasharray="952" class="draw" style="--len:952;animation-delay:0.3s"/>
+
+<g class="rise" style="animation-delay:0.50s">
+  <text x="34" y="405" class="serif" font-size="29" fill="#F2F8FC">36</text>
+  <text x="72" y="392" class="mono" font-size="10" fill="#89CFF0">public repos</text>
+  <text x="72" y="408" class="sans" font-size="10.5" fill="#64748B">on GitHub</text>
+</g><line x1="210" y1="370" x2="210" y2="418" stroke="#1c2b3a"/>
+<g class="rise" style="animation-delay:0.58s">
+  <text x="226" y="405" class="serif" font-size="29" fill="#F2F8FC">5</text>
+  <text x="250" y="392" class="mono" font-size="10" fill="#89CFF0">extensions</text>
+  <text x="250" y="408" class="sans" font-size="10.5" fill="#64748B">Chrome &amp; FF</text>
+</g><line x1="402" y1="370" x2="402" y2="418" stroke="#1c2b3a"/>
+<g class="rise" style="animation-delay:0.66s">
+  <text x="418" y="405" class="serif" font-size="29" fill="#F2F8FC">2</text>
+  <text x="442" y="392" class="mono" font-size="10" fill="#89CFF0">Play apps</text>
+  <text x="442" y="408" class="sans" font-size="10.5" fill="#64748B">live on Android</text>
+</g><line x1="594" y1="370" x2="594" y2="418" stroke="#1c2b3a"/>
+<g class="rise" style="animation-delay:0.74s">
+  <text x="610" y="405" class="serif" font-size="29" fill="#F2F8FC">56+</text>
+  <text x="658" y="392" class="mono" font-size="10" fill="#89CFF0">AI prompts</text>
+  <text x="658" y="408" class="sans" font-size="10.5" fill="#64748B">growing daily</text>
+</g><line x1="786" y1="370" x2="786" y2="418" stroke="#1c2b3a"/>
+<g class="rise" style="animation-delay:0.82s">
+  <text x="802" y="405" class="serif" font-size="29" fill="#F2F8FC">9,200+</text>
+  <text x="888" y="392" class="mono" font-size="10" fill="#89CFF0">parkings</text>
+  <text x="888" y="408" class="sans" font-size="10.5" fill="#64748B">in Stockholm</text>
+</g>
+</svg>

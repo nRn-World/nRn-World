@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="416" viewBox="0 0 500 416" role="img" aria-label="DoneTogether — Shared lists synced live for families and teams.">
+<title>DoneTogether — Shared lists synced live for families and teams.</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a0a0c"/>
+    <stop offset="100%" stop-color="#040405"/>
+  </linearGradient>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#89CFF0" stroke-opacity="0.065" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow" cx="18%" cy="0%" r="65%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.11"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowR" cx="82%" cy="12%" r="60%">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0.09"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="lineFade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#89CFF0" stop-opacity="0"/>
+    <stop offset="18%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="82%" stop-color="#89CFF0" stop-opacity="0.65"/>
+    <stop offset="100%" stop-color="#89CFF0" stop-opacity="0"/>
+  </linearGradient>
+  
+  <style>
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-weight: 400; }
+    .it { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 400; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .rise { animation: rise .8s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes rise { from { transform: translateY(8px); } }
+    .fade { animation: fade .8s ease-out backwards; }
+    @keyframes fade { from { opacity: 0.85; } }
+    .breathe { animation: breathe 3.8s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .blink { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+    @keyframes twinkle { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .flow { animation: flow 2.4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .flow-r { animation: flowr 3.6s linear infinite; }
+    @keyframes flowr { to { stroke-dashoffset: 24; } }
+    .draw { animation: draw 1.4s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes draw { from { opacity: 0.55; } }
+    .kose { animation: kose .7s cubic-bezier(.16,1,.3,1) backwards; }
+    @keyframes kose { from { transform: translate(var(--dx, 0px), var(--dy, 0px)); } }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 0.3; } 50% { opacity: 0.95; } }
+    .ripple { transform-box: fill-box; transform-origin: center; animation: ripple 2.8s ease-out infinite; }
+    @keyframes ripple { from { transform: scale(.4); opacity: .9; } to { transform: scale(3); opacity: 0; } }
+    .marquee { animation: marquee 48s linear infinite; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-960px); } }
+    
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+</defs>
+
+<rect width="500" height="416" rx="16" fill="url(#bg)"/>
+<rect width="500" height="416" rx="16" fill="url(#grid)"/>
+<rect width="500" height="416" rx="16" fill="url(#glowR)"/>
+<rect x="0.5" y="0.5" width="499" height="415" rx="15.5" fill="none" stroke="#1c2b3a"/>
+<!-- Mini-UI Stage -->
+<rect x="18" y="18" width="464" height="196" rx="12" fill="#080c12" stroke="#1c2b3a"/>
+<g class="fade" style="animation-delay:0.1s">
+  <text x="36" y="42" class="mono" font-size="10" fill="#89CFF0" letter-spacing="1.2">SHARED LISTS · REAL-TIME SYNC</text>
+  <rect x="366" y="29" width="100" height="20" rx="10" fill="rgba(137,207,240,0.12)" stroke="#89CFF0" stroke-opacity="0.6"/>
+  <circle cx="380" cy="39" r="3" fill="#89CFF0" class="breathe"/>
+  <text x="390" y="42.5" class="mono" font-size="9" fill="#BAE6FD">LIVE SYNC</text>
+  
+  <rect x="34" y="58" width="432" height="38" rx="8" fill="#060a11" stroke="#1c2b3a"/>
+  <rect x="48" y="68" width="18" height="18" rx="5" fill="#89CFF0" stroke="#89CFF0" class=""/>
+  <path d="M52 77 l3.5 3.5 l6.5 -7" fill="none" stroke="#040405" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="81" class="sans" font-size="12" fill="#94A3B8">Milk, oats &amp; fresh coffee</text>
+  <text x="452" y="80.5" text-anchor="end" class="mono" font-size="9" fill="#89CFF0">SYNCED</text>
+  <rect x="34" y="104" width="432" height="38" rx="8" fill="#060a11" stroke="#1c2b3a"/>
+  <rect x="48" y="114" width="18" height="18" rx="5" fill="#89CFF0" stroke="#89CFF0" class=""/>
+  <path d="M52 123 l3.5 3.5 l6.5 -7" fill="none" stroke="#040405" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="127" class="sans" font-size="12" fill="#94A3B8">Book family dinner Friday</text>
+  <text x="452" y="126.5" text-anchor="end" class="mono" font-size="9" fill="#89CFF0">SYNCED</text>
+  <rect x="34" y="150" width="432" height="38" rx="8" fill="#0d1420" stroke="#89CFF0"/>
+  <rect x="48" y="160" width="18" height="18" rx="5" fill="none" stroke="#89CFF0" class="breathe"/>
+  
+  <text x="78" y="173" class="sans" font-size="12" fill="#F2F8FC">Pick up parcel before 18:00</text>
+  <text x="452" y="172.5" text-anchor="end" class="mono" font-size="9" fill="#89CFF0">SHARED</text></g>
+<!-- Meta Row -->
+<g class="fade" style="animation-delay:0.18s">
+  <circle cx="28" cy="240" r="2.6" fill="#89CFF0" class="breathe"/>
+  <text x="39" y="244" class="mono" font-size="10" fill="#89CFF0" letter-spacing="1.3">04 · 02  ·  GOOGLE PLAY</text>
+  <rect x="414" y="229" width="68" height="22" rx="11" fill="rgba(137,207,240,0.12)" stroke="#89CFF0" stroke-opacity="0.65"/>
+  <circle cx="429" cy="240" r="3" fill="#89CFF0" class="breathe"/>
+  <text x="439" y="243.5" class="mono" font-size="9.5" font-weight="700" fill="#BAE6FD">LIVE</text>
+</g>
+<!-- Editorial Copy -->
+<g class="rise" style="animation-delay:0.24s">
+  <text x="22" y="284" class="serif" font-size="29" fill="#F2F8FC">DoneTogether</text>
+  <text x="22" y="308" class="it" font-size="14.5" fill="#89CFF0">Shared lists synced live for families and teams.</text>
+</g>
+<g class="rise" style="animation-delay:0.32s">
+  <text x="22" y="338" class="sans" font-size="12.5" fill="#94A3B8">Create shared to-do and shopping lists where every check-off</text>
+  <text x="22" y="357" class="sans" font-size="12.5" fill="#94A3B8">updates in real time across everyone’s phone.</text>
+</g>
+<!-- Bottom Tag Pills -->
+<g class="rise" style="animation-delay:0.4s">
+<rect x="22" y="376" width="108" height="22" rx="6" fill="#0d1420" stroke="#1c2b3a"/>
+<text x="76" y="390.5" text-anchor="middle" class="mono" font-size="9.5" fill="#BAE6FD">Google Play</text><rect x="138" y="376" width="108" height="22" rx="6" fill="#0d1420" stroke="#1c2b3a"/>
+<text x="192" y="390.5" text-anchor="middle" class="mono" font-size="9.5" fill="#BAE6FD">Live Sync</text><rect x="254" y="376" width="108" height="22" rx="6" fill="#0d1420" stroke="#1c2b3a"/>
+<text x="308" y="390.5" text-anchor="middle" class="mono" font-size="9.5" fill="#BAE6FD">Android</text>
+</g>
+</svg>
