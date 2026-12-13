@@ -24,6 +24,8 @@
 
 <img src="assets/map.svg" width="100%" alt="From Diyarbakır to Stockholm — 2,812 km connected by code." />
 
+<img src="assets/story.svg" width="100%" alt="Behind nRnWorld — born in 1986, passionate about music, coding, football, data centers and sharing free open educational projects." />
+
 <img src="assets/about.svg" width="100%" alt="About nRnWorld — indie builder in Stockholm, Sweden creating free browser extensions, mobile apps and websites." />
 
 <a name="website"></a>

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { navPillSvg, sectionBannerSvg, footerBannerSvg } from './svg-core.mjs';
 import { nrnHeaderBannerSvg } from './svg-header.mjs';
 import { mapCardSvg } from './svg-map.mjs';
+import { storyEditorialCard } from './svg-story.mjs';
 import { tallProjectCard, wideFeatureCard, aboutEditorialCard, hubMiniCardSvg, nrnworldBannerSvg } from './svg-cards.mjs';
 import { MOCKUPS, HUB_CARDS, iconUri } from './svg-mockups.mjs';
 import { techIconSvg, TECH_ITEMS } from './svg-tech.mjs';
@@ -82,8 +83,9 @@ save('section-contact.svg', sectionBannerSvg({
   lead1: 'Reach out directly via bynrnworld@gmail.com or explore everything at nrnworld.one.',
 }));
 
-// 3. Dot-Matrix Map (Diyarbakir <-> Stockholm) + About Card + Website & Clickable 6-App Hub Grid
+// 3. Dot-Matrix Map (Diyarbakir <-> Stockholm) + Story & About Card + Website & Clickable 6-App Hub Grid
 save('map.svg', mapCardSvg());
+save('story.svg', storyEditorialCard());
 save('about.svg', aboutEditorialCard());
 save('card-nrnworld.svg', nrnworldBannerSvg());
 for (const h of HUB_CARDS) {
