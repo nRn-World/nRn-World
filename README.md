@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/orbit.webp" alt="nRnWorld — portrait with apps orbiting" width="380" />
+<img src="assets/orbit.webp" alt="nRnWorld — portrait with apps orbiting" width="435" />
 
 <img src="assets/header-nrn.svg" width="100%" alt="nRnWorld — I dream. I build. I share. Free browser extensions, Android apps, websites and SecretPrompts built in Stockholm, Sweden." />
 
